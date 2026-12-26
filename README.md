@@ -1,14 +1,18 @@
-# Mistral AI Pixel Sprites
+# Mistral Pixel Icons
 
-> An unofficial, searchable collection of transparent **Mistral AI pixel-art sprites**, model emblems, and animated pixel cats. Website screenshots, page thumbnails, opaque backgrounds, and duplicate assets are excluded.
+`poinncare/mistral-pixel-icons` is an unofficial archive of **Mistral AI pixel icons** and model emblems in transparent SVG and WebP, with animated pixel cats in GIF.
 
 ![Animated Mistral pixel cat](source/cats/cat-chilling-black.gif)
 
 ## Gallery
 
-All 81 sprites are shown below. The 22 additions from December 2026 appear first.
+Browse all 81 sprites below, with the 22 additions from December 2026 first. Open the [icon files](source/), browse the [animated pixel cats](source/cats/), or [download the complete archive](https://github.com/poinncare/mistral-pixel-icons/archive/refs/heads/main.zip).
 
 ![Gallery of all 81 Mistral pixel sprites, with still frames for the animated cats](showcase/sprite-gallery.png)
+
+### Model icons
+
+The collection includes [Mistral 5 Nano](source/Icon-Model-Mistral-5-Nano.svg), [Mistral 5 Flash](source/Icon-Model-Mistral-5-Flash.svg), [Mistral Large 4](source/Icon-Model-Large-4.svg), [Codestral](source/Icon-Model-Codestral.svg), [Voxtral TTS](source/Icon-Model-Voxtral-TTS.svg), [Clipstral](source/Icon-Model-Clipstral.svg), and [Timestral](source/Icon-Model-Timestral.svg).
 
 ## Library layout
 
@@ -46,7 +50,3 @@ Assets were collected from public pages on [mistral.ai](https://mistral.ai/) on 
 ## Important notice
 
 This is an **unofficial, community-maintained archive**. Mistral AI names, logos, icons, artwork, and trademarks belong to Mistral AI and their respective owners. This repository does not grant any license or imply endorsement, partnership, or affiliation. Review the [official Mistral brand guidance](https://mistral.ai/brand/) before using these assets in a product, publication, or commercial work.
-
-## Search keywords
-
-Mistral AI pixel sprites · Mistral pixel art · Mistral transparent assets · Mistral model sprites · Mistral SVG sprites · Mistral WebP sprites · Mistral animated pixel cat
