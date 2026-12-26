@@ -2,9 +2,7 @@
 
 > An unofficial, searchable collection of transparent **Mistral AI pixel-art sprites**, model emblems, and animated pixel cats. Website screenshots, page thumbnails, opaque backgrounds, and duplicate assets are excluded.
 
-![Animated Mistral pixel cat](source/cats/cat-chilling-black.gif)
-
-![Overview of all Mistral pixel sprites](showcase/icon-grid.png)
+![Overview of all Mistral pixel sprites, with still frames for the animated cats](showcase/icon-grid.png)
 
 ## Library layout
 
@@ -12,21 +10,21 @@
 | --- | --- |
 | [`source/`](source) | Transparent SVG and WebP sprites |
 | [`source/cats/`](source/cats) | Animated transparent pixel cats in GIF |
-| [`showcase/`](showcase) | Transparent overview image generated from `source/` |
+| [`showcase/`](showcase) | Transparent preview of the full library, including a still frame from each GIF |
 | [`metadata/`](metadata) | Sources, SHA-256 hashes, and provenance |
 
 ## Quality policy
 
 - Every retained image is a standalone transparent sprite or animation.
 - Website screenshots, UI captures, hero images, card thumbnails, and opaque-background imagery are excluded.
-- Identical source files are deduplicated by SHA-256.
+- The library keeps one file per design and checks for duplicates by checksum and appearance.
 - SVG sprites with visible seams use `shape-rendering="crispEdges"` to keep pixel edges sharp when scaled.
 - `source/` is the canonical asset directory; it contains no generated duplicates.
 
 ## Quick use
 
 ```html
-<img class="pixel-sprite" src="source/icon-m-flower.svg" alt="Mistral pixel flower sprite" width="112" height="112" />
+<img class="pixel-sprite" src="source/Icon-Model-Small.svg" alt="Mistral pixel flower sprite" width="112" height="112" />
 ```
 
 ```css
