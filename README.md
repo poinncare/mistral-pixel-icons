@@ -6,7 +6,7 @@
 
 All 81 sprites are shown below. The 22 additions from December 2026 appear first.
 
-![Gallery of all 81 Mistral pixel sprites, with still frames for the animated cats](showcase/icon-grid.png?v=094a94f60e84)
+![Gallery of all 81 Mistral pixel sprites, with still frames for the animated cats](showcase/sprite-gallery.png)
 
 ## Library layout
 
