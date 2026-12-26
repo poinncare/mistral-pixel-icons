@@ -10,8 +10,8 @@
 
 | Folder | Contents |
 | --- | --- |
-| [`source/`](source) | All unique, original transparent sprites — SVG and WebP in one flat directory |
-| [`animations/cats/`](animations/cats) | Animated transparent pixel cats in GIF |
+| [`source/`](source) | Transparent SVG and WebP sprites |
+| [`source/cats/`](source/cats) | Animated transparent pixel cats in GIF |
 | [`showcase/`](showcase) | Transparent overview image generated from `source/` |
 | [`metadata/`](metadata) | Sources, SHA-256 hashes, and provenance |
 
@@ -20,12 +20,13 @@
 - Every retained image is a standalone transparent sprite or animation.
 - Website screenshots, UI captures, hero images, card thumbnails, and opaque-background imagery are excluded.
 - Identical source files are deduplicated by SHA-256.
+- SVG sprites with visible seams use `shape-rendering="crispEdges"` to keep pixel edges sharp when scaled.
 - `source/` is the canonical asset directory; it contains no generated duplicates.
 
 ## Quick use
 
 ```html
-<img src="source/icon-m-flower.svg" alt="Mistral pixel flower sprite" width="112" height="112" />
+<img class="pixel-sprite" src="source/icon-m-flower.svg" alt="Mistral pixel flower sprite" width="112" height="112" />
 ```
 
 ```css
@@ -36,7 +37,7 @@
 
 ## Source and provenance
 
-Assets were collected from public pages on [mistral.ai](https://mistral.ai/) on 24 June 2026, including the [Mistral brand page](https://mistral.ai/brand/). The full per-file source record, page references, SHA-256 hash, and file size are available in [`metadata/manifest.csv`](metadata/manifest.csv) and [`metadata/manifest.json`](metadata/manifest.json).
+Assets were collected from public pages on [mistral.ai](https://mistral.ai/) on 24 June and 26 December 2026, including the [Mistral brand page](https://mistral.ai/brand/). Both manifests list the source URL, referring pages, SHA-256, and byte size for each archived file. The `source_sha256` field records the original checksum when an SVG rendering setting was changed. See [`metadata/manifest.csv`](metadata/manifest.csv) or [`metadata/manifest.json`](metadata/manifest.json).
 
 ## Important notice
 

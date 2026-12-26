@@ -1,4 +1,4 @@
-<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg shape-rendering="crispEdges" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="16" y="12.7998" width="35.2" height="9.6" fill="#B9DAFF"/>
 <rect x="12.8" y="22.4004" width="38.4" height="25.6" fill="#151524"/>
 <rect x="18" y="16" width="3.2" height="3.2" fill="#E61300"/>

@@ -1,4 +1,4 @@
-<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg shape-rendering="crispEdges" width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M109.572 132H65V140H117V132H109.572Z" fill="#044298"/>
 <path d="M112.573 20H44V28H124V20H112.573Z" fill="#044298"/>
 <path d="M52 132H44V140H52V132Z" fill="#044298"/>

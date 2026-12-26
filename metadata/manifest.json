@@ -1,7 +1,7 @@
 [
   {
     "category": "animated-sprites",
-    "filename": "animations/cats/cat-chilling-black.gif",
+    "filename": "source/cats/cat-chilling-black.gif",
     "source_url": "https://mistral.ai/images/cat/cat-chilling-black.gif",
     "source_pages": "https://mistral.ai/fr/products/vibe/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/products/vibe/",
     "sha256": "ddf5fe5bf49a78fd135b9ff96edae54fb673219322c7b409f47feebfbe970271",
@@ -9,7 +9,7 @@
   },
   {
     "category": "animated-sprites",
-    "filename": "animations/cats/cat-sitting-black.gif",
+    "filename": "source/cats/cat-sitting-black.gif",
     "source_url": "https://mistral.ai/images/cat/cat-sitting-black.gif",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/brand/ | https://mistral.ai/fr/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/products/forge/ | https://mistral.ai/fr/products/studio/ | https://mistral.ai/fr/products/vibe/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/fr/services/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/products/forge/ | https://mistral.ai/it/products/studio/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/it/services/ | https://mistral.ai/it/solutions/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/models/ | https://mistral.ai/preview/ | https://mistral.ai/pricing/ | https://mistral.ai/products/compute/ | https://mistral.ai/products/forge/ | https://mistral.ai/products/studio/ | https://mistral.ai/products/vibe/ | https://mistral.ai/products/vibe/code/ | https://mistral.ai/services/ | https://mistral.ai/solutions/ | https://mistral.ai/solutions/coding/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/document-ai/ | https://mistral.ai/solutions/speech/",
     "sha256": "6fd280f752708c03e5d3be6ce8abf0b33f546b8d170d1938c766d10eddd90cb6",
@@ -20,48 +20,54 @@
     "filename": "source/bag.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/bag.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/about/ | https://mistral.ai/fr/ | https://mistral.ai/fr/about/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/industry/finance/ | https://mistral.ai/it/ | https://mistral.ai/it/about/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/solutions/ | https://mistral.ai/preview/ | https://mistral.ai/pricing/ | https://mistral.ai/solutions/",
-    "sha256": "ac0d5ec410d13a10ed2608d18dab52125124f8f03f04a2cd06d13c495b1fe2da",
-    "bytes": 2064
+    "sha256": "89c8a3464b33401a477a88398d36da2a18cbebcdb49d9d966c227b1d836943e6",
+    "bytes": 2093,
+    "source_sha256": "ac0d5ec410d13a10ed2608d18dab52125124f8f03f04a2cd06d13c495b1fe2da"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/cubes.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/cubes.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/fr/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/preview/",
-    "sha256": "d98cdc3553fb8d7a4757898e3fdafbdf8ee0ec756e80ca35f7d931208665fc1f",
-    "bytes": 5252
+    "sha256": "b25225f332331ce8ce5618e3af47a152b74ac136194967a9792b79565774b5d0",
+    "bytes": 5281,
+    "source_sha256": "d98cdc3553fb8d7a4757898e3fdafbdf8ee0ec756e80ca35f7d931208665fc1f"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/earth.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/earth.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/about/ | https://mistral.ai/fr/ | https://mistral.ai/fr/about/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/about/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/it/solutions/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/preview/ | https://mistral.ai/pricing/ | https://mistral.ai/products/vibe/code/ | https://mistral.ai/solutions/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/document-ai/",
-    "sha256": "065ae94378aa643c3b65499c2678d5ba21402aec600e76faca3bb3d88192043e",
-    "bytes": 4179
+    "sha256": "dd0cc3714147b4f3abae8533ddf186b37254091c610d9e110987c7083758792c",
+    "bytes": 4208,
+    "source_sha256": "065ae94378aa643c3b65499c2678d5ba21402aec600e76faca3bb3d88192043e"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-blue-puzzle-cube.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-blue-puzzle-cube.svg",
     "source_pages": "https://mistral.ai/fr/models/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/it/models/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/models/ | https://mistral.ai/solutions/custom-model-training/",
-    "sha256": "2d319993ce4868614fadb33215ddec8f144b74d0a828b66821b5ebca2137f7b2",
-    "bytes": 8878
+    "sha256": "58f8b2e72b0b2e0087ddfa5e7ed42d9b331037a60461ca08f127d335387251ac",
+    "bytes": 8907,
+    "source_sha256": "2d319993ce4868614fadb33215ddec8f144b74d0a828b66821b5ebca2137f7b2"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-building.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-building.svg",
     "source_pages": "https://mistral.ai/fr/products/vibe/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/products/vibe/",
-    "sha256": "43ccff09871688f30c2c99bed057a9b7b26b59ead40b91ea42b6434d5ef07510",
-    "bytes": 2999
+    "sha256": "44bf826ec7e4a5295fd4d5057a46049f07c7d7ed7890ef61d9526e37de30e88f",
+    "bytes": 3028,
+    "source_sha256": "43ccff09871688f30c2c99bed057a9b7b26b59ead40b91ea42b6434d5ef07510"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-bullhorn.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-bullhorn.svg",
     "source_pages": "https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/solutions/speech/",
-    "sha256": "4ba4d764ebf58bbda70b8d72a91b0c43bb012c974163649cab5b3830a1389480",
-    "bytes": 2689
+    "sha256": "2f320d894859f80d752c653fa1a28ddca3dea967d109e7b212db72c8d263cb81",
+    "bytes": 2718,
+    "source_sha256": "4ba4d764ebf58bbda70b8d72a91b0c43bb012c974163649cab5b3830a1389480"
   },
   {
     "category": "pixel-sprites",
@@ -76,32 +82,36 @@
     "filename": "source/icon-car.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-car.svg",
     "source_pages": "https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/solutions/speech/",
-    "sha256": "1dc5161eba7c17bd688e3a3df3ff0afb4feb0e088cae348fe02c8b434b520b08",
-    "bytes": 4255
+    "sha256": "92b4bb726d3af178ee674442fbf781e18d6cad163005bd939cafb3a0df6d7536",
+    "bytes": 4284,
+    "source_sha256": "1dc5161eba7c17bd688e3a3df3ff0afb4feb0e088cae348fe02c8b434b520b08"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-crown.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-crown.svg",
     "source_pages": "https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/solutions/coding/ | https://mistral.ai/solutions/custom-model-training/",
-    "sha256": "aea9375cc23c821c9736fb3e23a21c8efcd6d97e0a9678072c6a42c26b192280",
-    "bytes": 13522
+    "sha256": "bda791c0d0faba884f67c7ac71d48a57526ed3f7e864f8a7a142641d21acea2b",
+    "bytes": 13551,
+    "source_sha256": "aea9375cc23c821c9736fb3e23a21c8efcd6d97e0a9678072c6a42c26b192280"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-education.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-education.svg",
     "source_pages": "https://mistral.ai/fr/pricing/ | https://mistral.ai/it/pricing/ | https://mistral.ai/pricing/",
-    "sha256": "3ad00aad92dd1a4aef26fde114948fb2ef342f37257ed643348ce4c4d5e89088",
-    "bytes": 5388
+    "sha256": "2428d2a30f4d1f505384f5039f0fabce0f652aac4ba63b14564be25a59597af5",
+    "bytes": 5417,
+    "source_sha256": "3ad00aad92dd1a4aef26fde114948fb2ef342f37257ed643348ce4c4d5e89088"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-flower-pot.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-flower-pot.svg",
     "source_pages": "https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/solutions/custom-model-training/",
-    "sha256": "ab679e74d9429ae565642b78a3e5bcdccea785d54b9731d88b6d205f290c636d",
-    "bytes": 3099
+    "sha256": "7c4cd7a2fab82539a9379db0154a4f408fbbc643f546c37fdc879fb32e19dd92",
+    "bytes": 3128,
+    "source_sha256": "ab679e74d9429ae565642b78a3e5bcdccea785d54b9731d88b6d205f290c636d"
   },
   {
     "category": "pixel-sprites",
@@ -116,24 +126,27 @@
     "filename": "source/icon-hammer.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-hammer.svg",
     "source_pages": "https://mistral.ai/fr/products/compute/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/products/compute/",
-    "sha256": "c777c0be61c5ad23f0497c9ac656763f222787cc08bc5b44b2dad7cfb9c42607",
-    "bytes": 7240
+    "sha256": "817d21b7245e3196993ab12660dcf245e891a5b5878f3f6791d1fa55e71da97c",
+    "bytes": 7269,
+    "source_sha256": "c777c0be61c5ad23f0497c9ac656763f222787cc08bc5b44b2dad7cfb9c42607"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-headset.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-headset.svg",
     "source_pages": "https://mistral.ai/contact/ | https://mistral.ai/fr/contact/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/it/contact/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/products/compute/ | https://mistral.ai/solutions/speech/",
-    "sha256": "e8593f26d43a38dcdaaaebb836bf8667a617adde1fa7b4dcae376f586769a87a",
-    "bytes": 3141
+    "sha256": "c2d9904663ec6d09ccf32d9cafee539222e98d3424b0a7fb64b341555bbf2574",
+    "bytes": 3170,
+    "source_sha256": "e8593f26d43a38dcdaaaebb836bf8667a617adde1fa7b4dcae376f586769a87a"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-house.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-house.svg",
     "source_pages": "https://mistral.ai/fr/products/vibe/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/products/vibe/",
-    "sha256": "4321fdcb19a0c2ea95b06e86eafe28de17487bd43a54e1fc461e3dcb90192b75",
-    "bytes": 15119
+    "sha256": "ef51c186dfc43cea8e6814a7a2fa621d299a464ecfd77f078d8c5a18a1ebd428",
+    "bytes": 15148,
+    "source_sha256": "4321fdcb19a0c2ea95b06e86eafe28de17487bd43a54e1fc461e3dcb90192b75"
   },
   {
     "category": "pixel-sprites",
@@ -148,40 +161,45 @@
     "filename": "source/icon-lab-beaker.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-lab-beaker.svg",
     "source_pages": "https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/products/compute/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/document-ai/",
-    "sha256": "9f208aa6e488c0cc5d2df9ca3420040a7a24fabb98a9020ebebc88488d12f473",
-    "bytes": 2742
+    "sha256": "69fd49146f0f59b02d036fca6c575a88ada58207d91746cc41313d22e7706df7",
+    "bytes": 2771,
+    "source_sha256": "9f208aa6e488c0cc5d2df9ca3420040a7a24fabb98a9020ebebc88488d12f473"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-layers-stack.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-layers-stack.svg",
     "source_pages": "https://mistral.ai/fr/services/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/it/services/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/services/ | https://mistral.ai/solutions/custom-model-training/",
-    "sha256": "5553e87afb4ef439ee3ca4dae671c46ebec3486b8869c4d3ee7687627752fe3b",
-    "bytes": 10833
+    "sha256": "7c526971ae8c49acd9fb2dc87c8bd2aa6343b7fffd7ea01926b6f544944a774b",
+    "bytes": 10862,
+    "source_sha256": "5553e87afb4ef439ee3ca4dae671c46ebec3486b8869c4d3ee7687627752fe3b"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-lock.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-lock.svg",
     "source_pages": "https://mistral.ai/careers/ | https://mistral.ai/contact/ | https://mistral.ai/fr/careers/ | https://mistral.ai/fr/contact/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/it/careers/ | https://mistral.ai/it/contact/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/solutions/coding/",
-    "sha256": "2b99cd3b9775db8ad3fa5e68c43e9fc8e5bf8101b123b8c508c06c41a408d346",
-    "bytes": 2097
+    "sha256": "ef56666829eabc9df682e9723818d6aa978892d71bcb3bf884d8bc3c5ef9a24f",
+    "bytes": 2126,
+    "source_sha256": "2b99cd3b9775db8ad3fa5e68c43e9fc8e5bf8101b123b8c508c06c41a408d346"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-book-red.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-book-red.svg",
     "source_pages": "https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/pricing/ | https://mistral.ai/products/vibe/code/",
-    "sha256": "a0f3ff51a4d8373991a59bd0dc98870303cd41f7877340200b08edb9ef5fa00c",
-    "bytes": 2138
+    "sha256": "ee92f5f4e40a70849949de693f427815e99f09eaeb296c5256eb7f841d91777c",
+    "bytes": 2167,
+    "source_sha256": "a0f3ff51a4d8373991a59bd0dc98870303cd41f7877340200b08edb9ef5fa00c"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-cloud.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-cloud.svg",
     "source_pages": "https://mistral.ai/fr/services/ | https://mistral.ai/it/services/ | https://mistral.ai/services/",
-    "sha256": "881b0a22f25472263fb7e45256b27e96f9d5aaadfe87b449a6ae91105f7e1fed",
-    "bytes": 20700
+    "sha256": "6140714ed3c44643ca3f7fc2f013d09af255a922751167a4e434c81168b983ec",
+    "bytes": 20729,
+    "source_sha256": "881b0a22f25472263fb7e45256b27e96f9d5aaadfe87b449a6ae91105f7e1fed"
   },
   {
     "category": "pixel-sprites",
@@ -196,168 +214,189 @@
     "filename": "source/icon-m-fire.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-fire.svg",
     "source_pages": "https://mistral.ai/fr/services/ | https://mistral.ai/it/services/ | https://mistral.ai/services/",
-    "sha256": "3bef51f8ccdea33d086d8de89ce26e3dd426cc36bf42284fa7a7342e3f696f8a",
-    "bytes": 4115
+    "sha256": "fd5c939686d1a977f056d18aac1de29dbcc0bca397f7d455e6886d0e8fa2cd9c",
+    "bytes": 4144,
+    "source_sha256": "3bef51f8ccdea33d086d8de89ce26e3dd426cc36bf42284fa7a7342e3f696f8a"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-flower.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-flower.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/about/ | https://mistral.ai/brand/ | https://mistral.ai/careers/ | https://mistral.ai/contact/ | https://mistral.ai/customers/ | https://mistral.ai/customers/airbus/ | https://mistral.ai/customers/ardian/ | https://mistral.ai/customers/asml/ | https://mistral.ai/customers/austrian-academy-of-sciences/ | https://mistral.ai/customers/axa/ | https://mistral.ai/customers/belfius/ | https://mistral.ai/customers/bigdatacorp/ | https://mistral.ai/customers/bmw/ | https://mistral.ai/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/customers/bnp-paribas/ | https://mistral.ai/customers/brave/ | https://mistral.ai/customers/capgemini/ | https://mistral.ai/customers/cisco/ | https://mistral.ai/customers/cloudflare/ | https://mistral.ai/customers/cma-cgm/ | https://mistral.ai/customers/dso/ | https://mistral.ai/customers/epo/ | https://mistral.ai/customers/ericsson/ | https://mistral.ai/customers/fastweb/ | https://mistral.ai/customers/france-travail/ | https://mistral.ai/customers/french-ministry-of-defense/ | https://mistral.ai/customers/french-ministry-of-digital-transition/ | https://mistral.ai/customers/front/ | https://mistral.ai/customers/gojob/ | https://mistral.ai/customers/government-of-luxembourg/ | https://mistral.ai/customers/harvey/ | https://mistral.ai/customers/helsing/ | https://mistral.ai/customers/hsbc/ | https://mistral.ai/customers/htx/ | https://mistral.ai/customers/hugging-face/ | https://mistral.ai/customers/ibm/ | https://mistral.ai/customers/knowunity/ | https://mistral.ai/customers/lamini/ | https://mistral.ai/customers/lindy/ | https://mistral.ai/customers/mars/ | https://mistral.ai/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/customers/mirakl/ | https://mistral.ai/customers/mongodb/ | https://mistral.ai/customers/octoai/ | https://mistral.ai/customers/orange/ | https://mistral.ai/customers/pierre-fabre/ | https://mistral.ai/customers/pretto/ | https://mistral.ai/customers/qonto/ | https://mistral.ai/customers/quora/ | https://mistral.ai/customers/sap/ | https://mistral.ai/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/customers/sncf/ | https://mistral.ai/customers/snowflake/ | https://mistral.ai/customers/stellantis/ | https://mistral.ai/customers/superinsight/ | https://mistral.ai/customers/synapse-medicine/ | https://mistral.ai/customers/totalenergies/ | https://mistral.ai/customers/university-of-groningen/ | https://mistral.ai/customers/veolia/ | https://mistral.ai/customers/zalando/ | https://mistral.ai/debug/ | https://mistral.ai/error/ | https://mistral.ai/fr/ | https://mistral.ai/fr/about/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/careers/ | https://mistral.ai/fr/contact/ | https://mistral.ai/fr/customers/ | https://mistral.ai/fr/customers/airbus/ | https://mistral.ai/fr/customers/ardian/ | https://mistral.ai/fr/customers/asml/ | https://mistral.ai/fr/customers/austrian-academy-of-sciences/ | https://mistral.ai/fr/customers/axa/ | https://mistral.ai/fr/customers/belfius/ | https://mistral.ai/fr/customers/bigdatacorp/ | https://mistral.ai/fr/customers/bmw/ | https://mistral.ai/fr/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/fr/customers/bnp-paribas/ | https://mistral.ai/fr/customers/brave/ | https://mistral.ai/fr/customers/capgemini/ | https://mistral.ai/fr/customers/cisco/ | https://mistral.ai/fr/customers/cloudflare/ | https://mistral.ai/fr/customers/cma-cgm/ | https://mistral.ai/fr/customers/dso/ | https://mistral.ai/fr/customers/epo/ | https://mistral.ai/fr/customers/ericsson/ | https://mistral.ai/fr/customers/fastweb/ | https://mistral.ai/fr/customers/france-travail/ | https://mistral.ai/fr/customers/french-ministry-of-defense/ | https://mistral.ai/fr/customers/french-ministry-of-digital-transition/ | https://mistral.ai/fr/customers/front/ | https://mistral.ai/fr/customers/gojob/ | https://mistral.ai/fr/customers/government-of-luxembourg/ | https://mistral.ai/fr/customers/harvey/ | https://mistral.ai/fr/customers/helsing/ | https://mistral.ai/fr/customers/hsbc/ | https://mistral.ai/fr/customers/htx/ | https://mistral.ai/fr/customers/hugging-face/ | https://mistral.ai/fr/customers/ibm/ | https://mistral.ai/fr/customers/knowunity/ | https://mistral.ai/fr/customers/lamini/ | https://mistral.ai/fr/customers/lindy/ | https://mistral.ai/fr/customers/mars/ | https://mistral.ai/fr/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/fr/customers/mirakl/ | https://mistral.ai/fr/customers/mongodb/ | https://mistral.ai/fr/customers/octoai/ | https://mistral.ai/fr/customers/orange/ | https://mistral.ai/fr/customers/pierre-fabre/ | https://mistral.ai/fr/customers/pretto/ | https://mistral.ai/fr/customers/qonto/ | https://mistral.ai/fr/customers/quora/ | https://mistral.ai/fr/customers/sap/ | https://mistral.ai/fr/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/fr/customers/sncf/ | https://mistral.ai/fr/customers/snowflake/ | https://mistral.ai/fr/customers/stellantis/ | https://mistral.ai/fr/customers/superinsight/ | https://mistral.ai/fr/customers/synapse-medicine/ | https://mistral.ai/fr/customers/totalenergies/ | https://mistral.ai/fr/customers/university-of-groningen/ | https://mistral.ai/fr/customers/veolia/ | https://mistral.ai/fr/customers/zalando/ | https://mistral.ai/fr/error/ | https://mistral.ai/fr/industry/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/fr/legal/ | https://mistral.ai/fr/legal/child-abuse/ | https://mistral.ai/fr/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/ | https://mistral.ai/fr/news/2024-ft-hackathon/ | https://mistral.ai/fr/news/about-mistral-ai/ | https://mistral.ai/fr/news/accelerate-ai-native-industry/ | https://mistral.ai/fr/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/fr/news/agents-api/ | https://mistral.ai/fr/news/ai-for-citizens/ | https://mistral.ai/fr/news/ai-now-summit-2026/ | https://mistral.ai/fr/news/ai-studio/ | https://mistral.ai/fr/news/all-new-le-chat/ | https://mistral.ai/fr/news/announcing-mistral-7b/ | https://mistral.ai/fr/news/batch-api/ | https://mistral.ai/fr/news/build-tweak-repeat/ | https://mistral.ai/fr/news/codestral-25-08/ | https://mistral.ai/fr/news/codestral-2501/ | https://mistral.ai/fr/news/codestral-embed/ | https://mistral.ai/fr/news/codestral-mamba/ | https://mistral.ai/fr/news/codestral/ | https://mistral.ai/fr/news/connectors/ | https://mistral.ai/fr/news/customization/ | https://mistral.ai/fr/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/fr/news/devstral-2-vibe-cli/ | https://mistral.ai/fr/news/devstral-2507/ | https://mistral.ai/fr/news/devstral/ | https://mistral.ai/fr/news/forge/ | https://mistral.ai/fr/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/fr/news/ki-fur-deutschland/ | https://mistral.ai/fr/news/la-plateforme/ | https://mistral.ai/fr/news/le-chat-dives-deep/ | https://mistral.ai/fr/news/le-chat-enterprise/ | https://mistral.ai/fr/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/fr/news/le-chat-mistral/ | https://mistral.ai/fr/news/leanstral/ | https://mistral.ai/fr/news/llm-as-rag-judge/ | https://mistral.ai/fr/news/magistral/ | https://mistral.ai/fr/news/mathstral/ | https://mistral.ai/fr/news/memory/ | https://mistral.ai/fr/news/ministraux/ | https://mistral.ai/fr/news/mistral-3/ | https://mistral.ai/fr/news/mistral-afp/ | https://mistral.ai/fr/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/fr/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/fr/news/mistral-chat/ | https://mistral.ai/fr/news/mistral-code/ | https://mistral.ai/fr/news/mistral-compute/ | https://mistral.ai/fr/news/mistral-large-2407/ | https://mistral.ai/fr/news/mistral-large/ | https://mistral.ai/fr/news/mistral-medium-3/ | https://mistral.ai/fr/news/mistral-moderation/ | https://mistral.ai/fr/news/mistral-nemo/ | https://mistral.ai/fr/news/mistral-ocr-3/ | https://mistral.ai/fr/news/mistral-ocr/ | https://mistral.ai/fr/news/mistral-saba/ | https://mistral.ai/fr/news/mistral-small-3-1/ | https://mistral.ai/fr/news/mistral-small-3/ | https://mistral.ai/fr/news/mistral-small-4/ | https://mistral.ai/fr/news/mistral-vibe-2-0/ | https://mistral.ai/fr/news/mixtral-8x22b/ | https://mistral.ai/fr/news/mixtral-of-experts/ | https://mistral.ai/fr/news/ocr-4/ | https://mistral.ai/fr/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/fr/news/physics-ai-research/ | https://mistral.ai/fr/news/pixtral-12b/ | https://mistral.ai/fr/news/pixtral-large/ | https://mistral.ai/fr/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/fr/news/search-toolkit/ | https://mistral.ai/fr/news/september-24-release/ | https://mistral.ai/fr/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/fr/news/vibe-agent/ | https://mistral.ai/fr/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/fr/news/voxtral-transcribe-2/ | https://mistral.ai/fr/news/voxtral-tts/ | https://mistral.ai/fr/news/voxtral/ | https://mistral.ai/fr/news/workflows/ | https://mistral.ai/fr/partners/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/products/forge/ | https://mistral.ai/fr/products/studio/ | https://mistral.ai/fr/products/vibe/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/fr/report/ | https://mistral.ai/fr/services/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/industry/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/about/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/careers/ | https://mistral.ai/it/contact/ | https://mistral.ai/it/customers/ | https://mistral.ai/it/customers/airbus/ | https://mistral.ai/it/customers/ardian/ | https://mistral.ai/it/customers/asml/ | https://mistral.ai/it/customers/austrian-academy-of-sciences/ | https://mistral.ai/it/customers/axa/ | https://mistral.ai/it/customers/belfius/ | https://mistral.ai/it/customers/bigdatacorp/ | https://mistral.ai/it/customers/bmw/ | https://mistral.ai/it/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/it/customers/bnp-paribas/ | https://mistral.ai/it/customers/brave/ | https://mistral.ai/it/customers/capgemini/ | https://mistral.ai/it/customers/cisco/ | https://mistral.ai/it/customers/cloudflare/ | https://mistral.ai/it/customers/cma-cgm/ | https://mistral.ai/it/customers/dso/ | https://mistral.ai/it/customers/epo/ | https://mistral.ai/it/customers/ericsson/ | https://mistral.ai/it/customers/fastweb/ | https://mistral.ai/it/customers/france-travail/ | https://mistral.ai/it/customers/french-ministry-of-defense/ | https://mistral.ai/it/customers/french-ministry-of-digital-transition/ | https://mistral.ai/it/customers/front/ | https://mistral.ai/it/customers/gojob/ | https://mistral.ai/it/customers/government-of-luxembourg/ | https://mistral.ai/it/customers/harvey/ | https://mistral.ai/it/customers/helsing/ | https://mistral.ai/it/customers/hsbc/ | https://mistral.ai/it/customers/htx/ | https://mistral.ai/it/customers/hugging-face/ | https://mistral.ai/it/customers/ibm/ | https://mistral.ai/it/customers/knowunity/ | https://mistral.ai/it/customers/lamini/ | https://mistral.ai/it/customers/lindy/ | https://mistral.ai/it/customers/mars/ | https://mistral.ai/it/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/it/customers/mirakl/ | https://mistral.ai/it/customers/mongodb/ | https://mistral.ai/it/customers/octoai/ | https://mistral.ai/it/customers/orange/ | https://mistral.ai/it/customers/pierre-fabre/ | https://mistral.ai/it/customers/pretto/ | https://mistral.ai/it/customers/qonto/ | https://mistral.ai/it/customers/quora/ | https://mistral.ai/it/customers/sap/ | https://mistral.ai/it/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/it/customers/sncf/ | https://mistral.ai/it/customers/snowflake/ | https://mistral.ai/it/customers/stellantis/ | https://mistral.ai/it/customers/superinsight/ | https://mistral.ai/it/customers/synapse-medicine/ | https://mistral.ai/it/customers/totalenergies/ | https://mistral.ai/it/customers/university-of-groningen/ | https://mistral.ai/it/customers/veolia/ | https://mistral.ai/it/customers/zalando/ | https://mistral.ai/it/error/ | https://mistral.ai/it/industry/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/it/legal/ | https://mistral.ai/it/legal/child-abuse/ | https://mistral.ai/it/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/ | https://mistral.ai/it/news/2024-ft-hackathon/ | https://mistral.ai/it/news/about-mistral-ai/ | https://mistral.ai/it/news/accelerate-ai-native-industry/ | https://mistral.ai/it/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/it/news/agents-api/ | https://mistral.ai/it/news/ai-for-citizens/ | https://mistral.ai/it/news/ai-now-summit-2026/ | https://mistral.ai/it/news/ai-studio/ | https://mistral.ai/it/news/all-new-le-chat/ | https://mistral.ai/it/news/announcing-mistral-7b/ | https://mistral.ai/it/news/batch-api/ | https://mistral.ai/it/news/build-tweak-repeat/ | https://mistral.ai/it/news/codestral-25-08/ | https://mistral.ai/it/news/codestral-2501/ | https://mistral.ai/it/news/codestral-embed/ | https://mistral.ai/it/news/codestral-mamba/ | https://mistral.ai/it/news/codestral/ | https://mistral.ai/it/news/connectors/ | https://mistral.ai/it/news/customization/ | https://mistral.ai/it/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/it/news/devstral-2-vibe-cli/ | https://mistral.ai/it/news/devstral-2507/ | https://mistral.ai/it/news/devstral/ | https://mistral.ai/it/news/forge/ | https://mistral.ai/it/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/it/news/ki-fur-deutschland/ | https://mistral.ai/it/news/la-plateforme/ | https://mistral.ai/it/news/le-chat-dives-deep/ | https://mistral.ai/it/news/le-chat-enterprise/ | https://mistral.ai/it/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/it/news/le-chat-mistral/ | https://mistral.ai/it/news/leanstral/ | https://mistral.ai/it/news/llm-as-rag-judge/ | https://mistral.ai/it/news/magistral/ | https://mistral.ai/it/news/mathstral/ | https://mistral.ai/it/news/memory/ | https://mistral.ai/it/news/ministraux/ | https://mistral.ai/it/news/mistral-3/ | https://mistral.ai/it/news/mistral-afp/ | https://mistral.ai/it/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/it/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/it/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/it/news/mistral-chat/ | https://mistral.ai/it/news/mistral-code/ | https://mistral.ai/it/news/mistral-compute/ | https://mistral.ai/it/news/mistral-large-2407/ | https://mistral.ai/it/news/mistral-large/ | https://mistral.ai/it/news/mistral-medium-3/ | https://mistral.ai/it/news/mistral-moderation/ | https://mistral.ai/it/news/mistral-nemo/ | https://mistral.ai/it/news/mistral-ocr-3/ | https://mistral.ai/it/news/mistral-ocr/ | https://mistral.ai/it/news/mistral-saba/ | https://mistral.ai/it/news/mistral-small-3-1/ | https://mistral.ai/it/news/mistral-small-3/ | https://mistral.ai/it/news/mistral-small-4/ | https://mistral.ai/it/news/mistral-vibe-2-0/ | https://mistral.ai/it/news/mixtral-8x22b/ | https://mistral.ai/it/news/mixtral-of-experts/ | https://mistral.ai/it/news/ocr-4/ | https://mistral.ai/it/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/it/news/physics-ai-research/ | https://mistral.ai/it/news/pixtral-12b/ | https://mistral.ai/it/news/pixtral-large/ | https://mistral.ai/it/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/it/news/search-toolkit/ | https://mistral.ai/it/news/september-24-release/ | https://mistral.ai/it/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/it/news/vibe-agent/ | https://mistral.ai/it/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/it/news/voxtral-transcribe-2/ | https://mistral.ai/it/news/voxtral-tts/ | https://mistral.ai/it/news/voxtral/ | https://mistral.ai/it/news/workflows/ | https://mistral.ai/it/partners/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/products/forge/ | https://mistral.ai/it/products/studio/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/it/report/ | https://mistral.ai/it/services/ | https://mistral.ai/it/solutions/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/legal/ | https://mistral.ai/legal/child-abuse/ | https://mistral.ai/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/models/ | https://mistral.ai/news/ | https://mistral.ai/news/2024-ft-hackathon/ | https://mistral.ai/news/about-mistral-ai/ | https://mistral.ai/news/accelerate-ai-native-industry/ | https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/news/agents-api/ | https://mistral.ai/news/ai-for-citizens/ | https://mistral.ai/news/ai-now-summit-2026/ | https://mistral.ai/news/ai-studio/ | https://mistral.ai/news/all-new-le-chat/ | https://mistral.ai/news/announcing-mistral-7b/ | https://mistral.ai/news/batch-api/ | https://mistral.ai/news/build-tweak-repeat/ | https://mistral.ai/news/codestral-25-08/ | https://mistral.ai/news/codestral-2501/ | https://mistral.ai/news/codestral-embed/ | https://mistral.ai/news/codestral-mamba/ | https://mistral.ai/news/codestral/ | https://mistral.ai/news/connectors/ | https://mistral.ai/news/customization/ | https://mistral.ai/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/news/devstral-2-vibe-cli/ | https://mistral.ai/news/devstral-2507/ | https://mistral.ai/news/devstral/ | https://mistral.ai/news/forge/ | https://mistral.ai/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/news/ki-fur-deutschland/ | https://mistral.ai/news/la-plateforme/ | https://mistral.ai/news/le-chat-dives-deep/ | https://mistral.ai/news/le-chat-enterprise/ | https://mistral.ai/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/news/le-chat-mistral/ | https://mistral.ai/news/leanstral/ | https://mistral.ai/news/llm-as-rag-judge/ | https://mistral.ai/news/magistral/ | https://mistral.ai/news/mathstral/ | https://mistral.ai/news/memory/ | https://mistral.ai/news/ministraux/ | https://mistral.ai/news/mistral-3/ | https://mistral.ai/news/mistral-afp/ | https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/news/mistral-chat/ | https://mistral.ai/news/mistral-code/ | https://mistral.ai/news/mistral-compute/ | https://mistral.ai/news/mistral-large-2407/ | https://mistral.ai/news/mistral-large/ | https://mistral.ai/news/mistral-medium-3/ | https://mistral.ai/news/mistral-moderation/ | https://mistral.ai/news/mistral-nemo/ | https://mistral.ai/news/mistral-ocr-3/ | https://mistral.ai/news/mistral-ocr/ | https://mistral.ai/news/mistral-saba/ | https://mistral.ai/news/mistral-small-3-1/ | https://mistral.ai/news/mistral-small-3/ | https://mistral.ai/news/mistral-small-4/ | https://mistral.ai/news/mistral-vibe-2-0/ | https://mistral.ai/news/mixtral-8x22b/ | https://mistral.ai/news/mixtral-of-experts/ | https://mistral.ai/news/ocr-4/ | https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/news/physics-ai-research/ | https://mistral.ai/news/pixtral-12b/ | https://mistral.ai/news/pixtral-large/ | https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/news/search-toolkit/ | https://mistral.ai/news/september-24-release/ | https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/news/vibe-agent/ | https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/news/voxtral-transcribe-2/ | https://mistral.ai/news/voxtral-tts/ | https://mistral.ai/news/voxtral/ | https://mistral.ai/news/workflows/ | https://mistral.ai/partners/ | https://mistral.ai/preview/ | https://mistral.ai/pricing/ | https://mistral.ai/products/ | https://mistral.ai/products/compute/ | https://mistral.ai/products/forge/ | https://mistral.ai/products/studio/ | https://mistral.ai/products/vibe/ | https://mistral.ai/products/vibe/code/ | https://mistral.ai/report/ | https://mistral.ai/services/ | https://mistral.ai/solutions/ | https://mistral.ai/solutions/coding/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/document-ai/ | https://mistral.ai/solutions/speech/",
-    "sha256": "c0aedb861efc7c0ad9faaeb17176fc1c1cab4d1a70aa3bcc06812450977ba04a",
-    "bytes": 4427
+    "sha256": "8c7a88533ac70eb4b8a80e019c6441e3843f604a6f323bcd455763346933b816",
+    "bytes": 4456,
+    "source_sha256": "c0aedb861efc7c0ad9faaeb17176fc1c1cab4d1a70aa3bcc06812450977ba04a"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-lightbulb.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-lightbulb.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/fr/ | https://mistral.ai/it/ | https://mistral.ai/preview/",
-    "sha256": "06fa215246acc4cb528e5d58f22192f430748aab81b8f83b402ce59d4896b4c4",
-    "bytes": 7266
+    "sha256": "e3dfb688320b570d271d80bbe13493f565f2397e486611189d7a12ac6937a34d",
+    "bytes": 7295,
+    "source_sha256": "06fa215246acc4cb528e5d58f22192f430748aab81b8f83b402ce59d4896b4c4"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-microphone.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-microphone.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/about/ | https://mistral.ai/brand/ | https://mistral.ai/careers/ | https://mistral.ai/contact/ | https://mistral.ai/customers/ | https://mistral.ai/customers/airbus/ | https://mistral.ai/customers/ardian/ | https://mistral.ai/customers/asml/ | https://mistral.ai/customers/austrian-academy-of-sciences/ | https://mistral.ai/customers/axa/ | https://mistral.ai/customers/belfius/ | https://mistral.ai/customers/bigdatacorp/ | https://mistral.ai/customers/bmw/ | https://mistral.ai/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/customers/bnp-paribas/ | https://mistral.ai/customers/brave/ | https://mistral.ai/customers/capgemini/ | https://mistral.ai/customers/cisco/ | https://mistral.ai/customers/cloudflare/ | https://mistral.ai/customers/cma-cgm/ | https://mistral.ai/customers/dso/ | https://mistral.ai/customers/epo/ | https://mistral.ai/customers/ericsson/ | https://mistral.ai/customers/fastweb/ | https://mistral.ai/customers/france-travail/ | https://mistral.ai/customers/french-ministry-of-defense/ | https://mistral.ai/customers/french-ministry-of-digital-transition/ | https://mistral.ai/customers/front/ | https://mistral.ai/customers/gojob/ | https://mistral.ai/customers/government-of-luxembourg/ | https://mistral.ai/customers/harvey/ | https://mistral.ai/customers/helsing/ | https://mistral.ai/customers/hsbc/ | https://mistral.ai/customers/htx/ | https://mistral.ai/customers/hugging-face/ | https://mistral.ai/customers/ibm/ | https://mistral.ai/customers/knowunity/ | https://mistral.ai/customers/lamini/ | https://mistral.ai/customers/lindy/ | https://mistral.ai/customers/mars/ | https://mistral.ai/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/customers/mirakl/ | https://mistral.ai/customers/mongodb/ | https://mistral.ai/customers/octoai/ | https://mistral.ai/customers/orange/ | https://mistral.ai/customers/pierre-fabre/ | https://mistral.ai/customers/pretto/ | https://mistral.ai/customers/qonto/ | https://mistral.ai/customers/quora/ | https://mistral.ai/customers/sap/ | https://mistral.ai/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/customers/sncf/ | https://mistral.ai/customers/snowflake/ | https://mistral.ai/customers/stellantis/ | https://mistral.ai/customers/superinsight/ | https://mistral.ai/customers/synapse-medicine/ | https://mistral.ai/customers/totalenergies/ | https://mistral.ai/customers/university-of-groningen/ | https://mistral.ai/customers/veolia/ | https://mistral.ai/customers/zalando/ | https://mistral.ai/debug/ | https://mistral.ai/error/ | https://mistral.ai/fr/ | https://mistral.ai/fr/about/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/careers/ | https://mistral.ai/fr/contact/ | https://mistral.ai/fr/customers/ | https://mistral.ai/fr/customers/airbus/ | https://mistral.ai/fr/customers/ardian/ | https://mistral.ai/fr/customers/asml/ | https://mistral.ai/fr/customers/austrian-academy-of-sciences/ | https://mistral.ai/fr/customers/axa/ | https://mistral.ai/fr/customers/belfius/ | https://mistral.ai/fr/customers/bigdatacorp/ | https://mistral.ai/fr/customers/bmw/ | https://mistral.ai/fr/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/fr/customers/bnp-paribas/ | https://mistral.ai/fr/customers/brave/ | https://mistral.ai/fr/customers/capgemini/ | https://mistral.ai/fr/customers/cisco/ | https://mistral.ai/fr/customers/cloudflare/ | https://mistral.ai/fr/customers/cma-cgm/ | https://mistral.ai/fr/customers/dso/ | https://mistral.ai/fr/customers/epo/ | https://mistral.ai/fr/customers/ericsson/ | https://mistral.ai/fr/customers/fastweb/ | https://mistral.ai/fr/customers/france-travail/ | https://mistral.ai/fr/customers/french-ministry-of-defense/ | https://mistral.ai/fr/customers/french-ministry-of-digital-transition/ | https://mistral.ai/fr/customers/front/ | https://mistral.ai/fr/customers/gojob/ | https://mistral.ai/fr/customers/government-of-luxembourg/ | https://mistral.ai/fr/customers/harvey/ | https://mistral.ai/fr/customers/helsing/ | https://mistral.ai/fr/customers/hsbc/ | https://mistral.ai/fr/customers/htx/ | https://mistral.ai/fr/customers/hugging-face/ | https://mistral.ai/fr/customers/ibm/ | https://mistral.ai/fr/customers/knowunity/ | https://mistral.ai/fr/customers/lamini/ | https://mistral.ai/fr/customers/lindy/ | https://mistral.ai/fr/customers/mars/ | https://mistral.ai/fr/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/fr/customers/mirakl/ | https://mistral.ai/fr/customers/mongodb/ | https://mistral.ai/fr/customers/octoai/ | https://mistral.ai/fr/customers/orange/ | https://mistral.ai/fr/customers/pierre-fabre/ | https://mistral.ai/fr/customers/pretto/ | https://mistral.ai/fr/customers/qonto/ | https://mistral.ai/fr/customers/quora/ | https://mistral.ai/fr/customers/sap/ | https://mistral.ai/fr/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/fr/customers/sncf/ | https://mistral.ai/fr/customers/snowflake/ | https://mistral.ai/fr/customers/stellantis/ | https://mistral.ai/fr/customers/superinsight/ | https://mistral.ai/fr/customers/synapse-medicine/ | https://mistral.ai/fr/customers/totalenergies/ | https://mistral.ai/fr/customers/university-of-groningen/ | https://mistral.ai/fr/customers/veolia/ | https://mistral.ai/fr/customers/zalando/ | https://mistral.ai/fr/error/ | https://mistral.ai/fr/industry/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/fr/legal/ | https://mistral.ai/fr/legal/child-abuse/ | https://mistral.ai/fr/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/ | https://mistral.ai/fr/news/2024-ft-hackathon/ | https://mistral.ai/fr/news/about-mistral-ai/ | https://mistral.ai/fr/news/accelerate-ai-native-industry/ | https://mistral.ai/fr/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/fr/news/agents-api/ | https://mistral.ai/fr/news/ai-for-citizens/ | https://mistral.ai/fr/news/ai-now-summit-2026/ | https://mistral.ai/fr/news/ai-studio/ | https://mistral.ai/fr/news/all-new-le-chat/ | https://mistral.ai/fr/news/announcing-mistral-7b/ | https://mistral.ai/fr/news/batch-api/ | https://mistral.ai/fr/news/build-tweak-repeat/ | https://mistral.ai/fr/news/codestral-25-08/ | https://mistral.ai/fr/news/codestral-2501/ | https://mistral.ai/fr/news/codestral-embed/ | https://mistral.ai/fr/news/codestral-mamba/ | https://mistral.ai/fr/news/codestral/ | https://mistral.ai/fr/news/connectors/ | https://mistral.ai/fr/news/customization/ | https://mistral.ai/fr/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/fr/news/devstral-2-vibe-cli/ | https://mistral.ai/fr/news/devstral-2507/ | https://mistral.ai/fr/news/devstral/ | https://mistral.ai/fr/news/forge/ | https://mistral.ai/fr/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/fr/news/ki-fur-deutschland/ | https://mistral.ai/fr/news/la-plateforme/ | https://mistral.ai/fr/news/le-chat-dives-deep/ | https://mistral.ai/fr/news/le-chat-enterprise/ | https://mistral.ai/fr/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/fr/news/le-chat-mistral/ | https://mistral.ai/fr/news/leanstral/ | https://mistral.ai/fr/news/llm-as-rag-judge/ | https://mistral.ai/fr/news/magistral/ | https://mistral.ai/fr/news/mathstral/ | https://mistral.ai/fr/news/memory/ | https://mistral.ai/fr/news/ministraux/ | https://mistral.ai/fr/news/mistral-3/ | https://mistral.ai/fr/news/mistral-afp/ | https://mistral.ai/fr/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/fr/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/fr/news/mistral-chat/ | https://mistral.ai/fr/news/mistral-code/ | https://mistral.ai/fr/news/mistral-compute/ | https://mistral.ai/fr/news/mistral-large-2407/ | https://mistral.ai/fr/news/mistral-large/ | https://mistral.ai/fr/news/mistral-medium-3/ | https://mistral.ai/fr/news/mistral-moderation/ | https://mistral.ai/fr/news/mistral-nemo/ | https://mistral.ai/fr/news/mistral-ocr-3/ | https://mistral.ai/fr/news/mistral-ocr/ | https://mistral.ai/fr/news/mistral-saba/ | https://mistral.ai/fr/news/mistral-small-3-1/ | https://mistral.ai/fr/news/mistral-small-3/ | https://mistral.ai/fr/news/mistral-small-4/ | https://mistral.ai/fr/news/mistral-vibe-2-0/ | https://mistral.ai/fr/news/mixtral-8x22b/ | https://mistral.ai/fr/news/mixtral-of-experts/ | https://mistral.ai/fr/news/ocr-4/ | https://mistral.ai/fr/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/fr/news/physics-ai-research/ | https://mistral.ai/fr/news/pixtral-12b/ | https://mistral.ai/fr/news/pixtral-large/ | https://mistral.ai/fr/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/fr/news/search-toolkit/ | https://mistral.ai/fr/news/september-24-release/ | https://mistral.ai/fr/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/fr/news/vibe-agent/ | https://mistral.ai/fr/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/fr/news/voxtral-transcribe-2/ | https://mistral.ai/fr/news/voxtral-tts/ | https://mistral.ai/fr/news/voxtral/ | https://mistral.ai/fr/news/workflows/ | https://mistral.ai/fr/partners/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/products/forge/ | https://mistral.ai/fr/products/studio/ | https://mistral.ai/fr/products/vibe/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/fr/report/ | https://mistral.ai/fr/services/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/industry/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/about/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/careers/ | https://mistral.ai/it/contact/ | https://mistral.ai/it/customers/ | https://mistral.ai/it/customers/airbus/ | https://mistral.ai/it/customers/ardian/ | https://mistral.ai/it/customers/asml/ | https://mistral.ai/it/customers/austrian-academy-of-sciences/ | https://mistral.ai/it/customers/axa/ | https://mistral.ai/it/customers/belfius/ | https://mistral.ai/it/customers/bigdatacorp/ | https://mistral.ai/it/customers/bmw/ | https://mistral.ai/it/customers/bnp-paribas-quote-as-feature/ | https://mistral.ai/it/customers/bnp-paribas/ | https://mistral.ai/it/customers/brave/ | https://mistral.ai/it/customers/capgemini/ | https://mistral.ai/it/customers/cisco/ | https://mistral.ai/it/customers/cloudflare/ | https://mistral.ai/it/customers/cma-cgm/ | https://mistral.ai/it/customers/dso/ | https://mistral.ai/it/customers/epo/ | https://mistral.ai/it/customers/ericsson/ | https://mistral.ai/it/customers/fastweb/ | https://mistral.ai/it/customers/france-travail/ | https://mistral.ai/it/customers/french-ministry-of-defense/ | https://mistral.ai/it/customers/french-ministry-of-digital-transition/ | https://mistral.ai/it/customers/front/ | https://mistral.ai/it/customers/gojob/ | https://mistral.ai/it/customers/government-of-luxembourg/ | https://mistral.ai/it/customers/harvey/ | https://mistral.ai/it/customers/helsing/ | https://mistral.ai/it/customers/hsbc/ | https://mistral.ai/it/customers/htx/ | https://mistral.ai/it/customers/hugging-face/ | https://mistral.ai/it/customers/ibm/ | https://mistral.ai/it/customers/knowunity/ | https://mistral.ai/it/customers/lamini/ | https://mistral.ai/it/customers/lindy/ | https://mistral.ai/it/customers/mars/ | https://mistral.ai/it/customers/ministry-of-high-tech-industry-of-armenia/ | https://mistral.ai/it/customers/mirakl/ | https://mistral.ai/it/customers/mongodb/ | https://mistral.ai/it/customers/octoai/ | https://mistral.ai/it/customers/orange/ | https://mistral.ai/it/customers/pierre-fabre/ | https://mistral.ai/it/customers/pretto/ | https://mistral.ai/it/customers/qonto/ | https://mistral.ai/it/customers/quora/ | https://mistral.ai/it/customers/sap/ | https://mistral.ai/it/customers/singapores-ministry-of-defence-mindef/ | https://mistral.ai/it/customers/sncf/ | https://mistral.ai/it/customers/snowflake/ | https://mistral.ai/it/customers/stellantis/ | https://mistral.ai/it/customers/superinsight/ | https://mistral.ai/it/customers/synapse-medicine/ | https://mistral.ai/it/customers/totalenergies/ | https://mistral.ai/it/customers/university-of-groningen/ | https://mistral.ai/it/customers/veolia/ | https://mistral.ai/it/customers/zalando/ | https://mistral.ai/it/error/ | https://mistral.ai/it/industry/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/it/legal/ | https://mistral.ai/it/legal/child-abuse/ | https://mistral.ai/it/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/ | https://mistral.ai/it/news/2024-ft-hackathon/ | https://mistral.ai/it/news/about-mistral-ai/ | https://mistral.ai/it/news/accelerate-ai-native-industry/ | https://mistral.ai/it/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/it/news/agents-api/ | https://mistral.ai/it/news/ai-for-citizens/ | https://mistral.ai/it/news/ai-now-summit-2026/ | https://mistral.ai/it/news/ai-studio/ | https://mistral.ai/it/news/all-new-le-chat/ | https://mistral.ai/it/news/announcing-mistral-7b/ | https://mistral.ai/it/news/batch-api/ | https://mistral.ai/it/news/build-tweak-repeat/ | https://mistral.ai/it/news/codestral-25-08/ | https://mistral.ai/it/news/codestral-2501/ | https://mistral.ai/it/news/codestral-embed/ | https://mistral.ai/it/news/codestral-mamba/ | https://mistral.ai/it/news/codestral/ | https://mistral.ai/it/news/connectors/ | https://mistral.ai/it/news/customization/ | https://mistral.ai/it/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/it/news/devstral-2-vibe-cli/ | https://mistral.ai/it/news/devstral-2507/ | https://mistral.ai/it/news/devstral/ | https://mistral.ai/it/news/forge/ | https://mistral.ai/it/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/it/news/ki-fur-deutschland/ | https://mistral.ai/it/news/la-plateforme/ | https://mistral.ai/it/news/le-chat-dives-deep/ | https://mistral.ai/it/news/le-chat-enterprise/ | https://mistral.ai/it/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/it/news/le-chat-mistral/ | https://mistral.ai/it/news/leanstral/ | https://mistral.ai/it/news/llm-as-rag-judge/ | https://mistral.ai/it/news/magistral/ | https://mistral.ai/it/news/mathstral/ | https://mistral.ai/it/news/memory/ | https://mistral.ai/it/news/ministraux/ | https://mistral.ai/it/news/mistral-3/ | https://mistral.ai/it/news/mistral-afp/ | https://mistral.ai/it/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/it/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/it/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/it/news/mistral-chat/ | https://mistral.ai/it/news/mistral-code/ | https://mistral.ai/it/news/mistral-compute/ | https://mistral.ai/it/news/mistral-large-2407/ | https://mistral.ai/it/news/mistral-large/ | https://mistral.ai/it/news/mistral-medium-3/ | https://mistral.ai/it/news/mistral-moderation/ | https://mistral.ai/it/news/mistral-nemo/ | https://mistral.ai/it/news/mistral-ocr-3/ | https://mistral.ai/it/news/mistral-ocr/ | https://mistral.ai/it/news/mistral-saba/ | https://mistral.ai/it/news/mistral-small-3-1/ | https://mistral.ai/it/news/mistral-small-3/ | https://mistral.ai/it/news/mistral-small-4/ | https://mistral.ai/it/news/mistral-vibe-2-0/ | https://mistral.ai/it/news/mixtral-8x22b/ | https://mistral.ai/it/news/mixtral-of-experts/ | https://mistral.ai/it/news/ocr-4/ | https://mistral.ai/it/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/it/news/physics-ai-research/ | https://mistral.ai/it/news/pixtral-12b/ | https://mistral.ai/it/news/pixtral-large/ | https://mistral.ai/it/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/it/news/search-toolkit/ | https://mistral.ai/it/news/september-24-release/ | https://mistral.ai/it/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/it/news/vibe-agent/ | https://mistral.ai/it/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/it/news/voxtral-transcribe-2/ | https://mistral.ai/it/news/voxtral-tts/ | https://mistral.ai/it/news/voxtral/ | https://mistral.ai/it/news/workflows/ | https://mistral.ai/it/partners/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/products/forge/ | https://mistral.ai/it/products/studio/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/it/report/ | https://mistral.ai/it/services/ | https://mistral.ai/it/solutions/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/legal/ | https://mistral.ai/legal/child-abuse/ | https://mistral.ai/license-mistral-ai-models-for-nvidia-inference-microservices/ | https://mistral.ai/models/ | https://mistral.ai/news/ | https://mistral.ai/news/2024-ft-hackathon/ | https://mistral.ai/news/about-mistral-ai/ | https://mistral.ai/news/accelerate-ai-native-industry/ | https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets/ | https://mistral.ai/news/agents-api/ | https://mistral.ai/news/ai-for-citizens/ | https://mistral.ai/news/ai-now-summit-2026/ | https://mistral.ai/news/ai-studio/ | https://mistral.ai/news/all-new-le-chat/ | https://mistral.ai/news/announcing-mistral-7b/ | https://mistral.ai/news/batch-api/ | https://mistral.ai/news/build-tweak-repeat/ | https://mistral.ai/news/codestral-25-08/ | https://mistral.ai/news/codestral-2501/ | https://mistral.ai/news/codestral-embed/ | https://mistral.ai/news/codestral-mamba/ | https://mistral.ai/news/codestral/ | https://mistral.ai/news/connectors/ | https://mistral.ai/news/customization/ | https://mistral.ai/news/debugging-memory-leak-in-vllm/ | https://mistral.ai/news/devstral-2-vibe-cli/ | https://mistral.ai/news/devstral-2507/ | https://mistral.ai/news/devstral/ | https://mistral.ai/news/forge/ | https://mistral.ai/news/introducing-physics-ai-at-mistral/ | https://mistral.ai/news/ki-fur-deutschland/ | https://mistral.ai/news/la-plateforme/ | https://mistral.ai/news/le-chat-dives-deep/ | https://mistral.ai/news/le-chat-enterprise/ | https://mistral.ai/news/le-chat-mcp-connectors-memories/ | https://mistral.ai/news/le-chat-mistral/ | https://mistral.ai/news/leanstral/ | https://mistral.ai/news/llm-as-rag-judge/ | https://mistral.ai/news/magistral/ | https://mistral.ai/news/mathstral/ | https://mistral.ai/news/memory/ | https://mistral.ai/news/ministraux/ | https://mistral.ai/news/mistral-3/ | https://mistral.ai/news/mistral-afp/ | https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/ | https://mistral.ai/news/mistral-ai-non-production-license-mnpl/ | https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/ | https://mistral.ai/news/mistral-chat/ | https://mistral.ai/news/mistral-code/ | https://mistral.ai/news/mistral-compute/ | https://mistral.ai/news/mistral-large-2407/ | https://mistral.ai/news/mistral-large/ | https://mistral.ai/news/mistral-medium-3/ | https://mistral.ai/news/mistral-moderation/ | https://mistral.ai/news/mistral-nemo/ | https://mistral.ai/news/mistral-ocr-3/ | https://mistral.ai/news/mistral-ocr/ | https://mistral.ai/news/mistral-saba/ | https://mistral.ai/news/mistral-small-3-1/ | https://mistral.ai/news/mistral-small-3/ | https://mistral.ai/news/mistral-small-4/ | https://mistral.ai/news/mistral-vibe-2-0/ | https://mistral.ai/news/mixtral-8x22b/ | https://mistral.ai/news/mixtral-of-experts/ | https://mistral.ai/news/ocr-4/ | https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/ | https://mistral.ai/news/physics-ai-research/ | https://mistral.ai/news/pixtral-12b/ | https://mistral.ai/news/pixtral-large/ | https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/ | https://mistral.ai/news/search-toolkit/ | https://mistral.ai/news/september-24-release/ | https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/ | https://mistral.ai/news/vibe-agent/ | https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/news/voxtral-transcribe-2/ | https://mistral.ai/news/voxtral-tts/ | https://mistral.ai/news/voxtral/ | https://mistral.ai/news/workflows/ | https://mistral.ai/partners/ | https://mistral.ai/preview/ | https://mistral.ai/pricing/ | https://mistral.ai/products/ | https://mistral.ai/products/compute/ | https://mistral.ai/products/forge/ | https://mistral.ai/products/studio/ | https://mistral.ai/products/vibe/ | https://mistral.ai/products/vibe/code/ | https://mistral.ai/report/ | https://mistral.ai/services/ | https://mistral.ai/solutions/ | https://mistral.ai/solutions/coding/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/document-ai/ | https://mistral.ai/solutions/speech/",
-    "sha256": "43ddfb3fbb251b5d5f6900827fe94940a81d7b3d738e6442961e5a47d41102ad",
-    "bytes": 10383
+    "sha256": "eca2c8026e04f607aa360ba77b98196588ea7367b9cdd26ebde5441f760980da",
+    "bytes": 10412,
+    "source_sha256": "43ddfb3fbb251b5d5f6900827fe94940a81d7b3d738e6442961e5a47d41102ad"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-mountain.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-mountain.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/fr/ | https://mistral.ai/it/ | https://mistral.ai/preview/",
-    "sha256": "8fa574691cc8d8baa04e17b1e11c7f4ff52bab0b53f492fa22b847dc45133572",
-    "bytes": 7753
+    "sha256": "51e2894ccaff0b468d0f11cf83203aba50a8a7d7c25e62de1addd9b57559d49b",
+    "bytes": 7782,
+    "source_sha256": "8fa574691cc8d8baa04e17b1e11c7f4ff52bab0b53f492fa22b847dc45133572"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-m-shoe.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-m-shoe.svg",
     "source_pages": "https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/it/pricing/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/models/ | https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/ | https://mistral.ai/pricing/ | https://mistral.ai/products/vibe/code/ | https://mistral.ai/solutions/coding/",
-    "sha256": "408bef45ce4138e4170288660328a74f6277508a9770ea6d9b246ce469f73cb3",
-    "bytes": 6885
+    "sha256": "fe801a5494c11bf896e56afd90f07e125b604a8c711150398ae6bcaa91b83c01",
+    "bytes": 6914,
+    "source_sha256": "408bef45ce4138e4170288660328a74f6277508a9770ea6d9b246ce469f73cb3"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-magnifying-glass.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-magnifying-glass.svg",
     "source_pages": "https://mistral.ai/fr/services/ | https://mistral.ai/it/services/ | https://mistral.ai/services/",
-    "sha256": "9f23b7a93626ca1c94ce153eb5b83abb94b55e1e9d4b2392bb083eba1c1fa0bb",
-    "bytes": 5053
+    "sha256": "647ea3f48e25fa1219b9ad02dabce79aa93dd224d108cfc84c60f9614b4ee41f",
+    "bytes": 5082,
+    "source_sha256": "9f23b7a93626ca1c94ce153eb5b83abb94b55e1e9d4b2392bb083eba1c1fa0bb"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-mailbox.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-mailbox.svg",
     "source_pages": "https://mistral.ai/contact/ | https://mistral.ai/fr/contact/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/it/contact/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/products/vibe/code/",
-    "sha256": "382b01d53014b5fa20f281833ddd20713834dac2d203e0510ce069bbf62d8c33",
-    "bytes": 8150
+    "sha256": "88a06e947a0a21b0098c1498ffb93bad5e25d9a35af4703ff67074989329a0f4",
+    "bytes": 8179,
+    "source_sha256": "382b01d53014b5fa20f281833ddd20713834dac2d203e0510ce069bbf62d8c33"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-7b.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/it/brand/",
-    "sha256": "20e74c86ce0bf1286b8644e7aacf6a96fe880331dcfd6a1ebb22198b211f69d2",
-    "bytes": 4157
+    "sha256": "e0b261df021085650e671f051e7a49896b7668e4c67761ad374ba2bc778cf22e",
+    "bytes": 4186,
+    "source_sha256": "20e74c86ce0bf1286b8644e7aacf6a96fe880331dcfd6a1ebb22198b211f69d2"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Classifier.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Classifier.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "a16d504e9b26fc9ef997ad3fe40cb45822decc55b22bdfa327bc959d4f2d52f3",
-    "bytes": 2941
+    "sha256": "b0181d66848058cd632fc7de0d986e884149c8e8adb803aff1a8228f3439a598",
+    "bytes": 2970,
+    "source_sha256": "a16d504e9b26fc9ef997ad3fe40cb45822decc55b22bdfa327bc959d4f2d52f3"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Codestral.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "3ec5a7e76f3a77d9e58f835cf3fdb3dda1c52f40efafb4bbcd4533aa62ac8558",
-    "bytes": 1137
+    "sha256": "c33ef70d01cac50a21bc1f06d534778444b913998370d6e64efc1a2d43b6ec38",
+    "bytes": 1166,
+    "source_sha256": "3ec5a7e76f3a77d9e58f835cf3fdb3dda1c52f40efafb4bbcd4533aa62ac8558"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Codestral_Embed.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "69ac2623815744ed611b900d66510b06d405c327e82a8c3a425456ba0ee10454",
-    "bytes": 1375
+    "sha256": "9675d30ef04cf316d28160c79e63eee26e3f23c76cc710e48812b2b361daf7d3",
+    "bytes": 1404,
+    "source_sha256": "69ac2623815744ed611b900d66510b06d405c327e82a8c3a425456ba0ee10454"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Devstral.svg",
     "source_url": "Mistral brand page display asset: icons/icon-m-code-window.svg",
     "source_pages": "https://mistral.ai/brand/",
-    "sha256": "31c5e6335a284eed4b9cb8b47719c8045de5b81eb6b799c09bcef10e6f12cec5",
-    "bytes": 1966
+    "sha256": "5debd5ee672cd542b90c7c54194777df4e7998aada2b93f2a1b59f5dd06c5325",
+    "bytes": 1995,
+    "source_sha256": "31c5e6335a284eed4b9cb8b47719c8045de5b81eb6b799c09bcef10e6f12cec5"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Embed.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "e2f007a4e9322fecfedec9dfbcf28abed994d2d37ac3df2549dae534b2ae2801",
-    "bytes": 3714
+    "sha256": "413dd24a9a03d984b889b8a8aab74eb43672d17e08dcdad5aef3422a9a7e9e41",
+    "bytes": 3743,
+    "source_sha256": "e2f007a4e9322fecfedec9dfbcf28abed994d2d37ac3df2549dae534b2ae2801"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Large_3.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Large%203.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/mistral-3/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/mistral-3/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/news/mistral-3/ | https://mistral.ai/pricing/",
-    "sha256": "cececa5007973898768d2c3c8add43b32f7af91c8c13d3e816471a980129d973",
-    "bytes": 6750
+    "sha256": "5e2e50f8fb89dfcaf47623410526b64ea62e74b3914169b0cf9c7bc152ce6f43",
+    "bytes": 6779,
+    "source_sha256": "cececa5007973898768d2c3c8add43b32f7af91c8c13d3e816471a980129d973"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Leanstral.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Leanstral.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "3d6875f7b745e58bf33ce2e8ef7e595c1ed646db6f6c5dd4c7da1e49869d6b46",
-    "bytes": 2083
+    "sha256": "a18135c1ad2621d046651d05433ada40eec8d072b833ad7034fe80d354965b3f",
+    "bytes": 2112,
+    "source_sha256": "3d6875f7b745e58bf33ce2e8ef7e595c1ed646db6f6c5dd4c7da1e49869d6b46"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Magistral.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/pricing/ | https://mistral.ai/pricing/",
-    "sha256": "838d2b66f9fbcd8df3c765e5099c53c3c9500aaa49adc59667f91ad1e4862cbb",
-    "bytes": 2869
+    "sha256": "2245dbb4f3753b1b21886947a112faca5d6182d96682eb50b56562466ed54662",
+    "bytes": 2898,
+    "source_sha256": "838d2b66f9fbcd8df3c765e5099c53c3c9500aaa49adc59667f91ad1e4862cbb"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Medium.svg",
     "source_url": "Mistral brand page display asset: model-icons/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg",
     "source_pages": "https://mistral.ai/brand/",
-    "sha256": "47c8d4b0bf38c886102f3ae86026e6281332688750fbef0fa0dc9a46f15b7f48",
-    "bytes": 6427
+    "sha256": "58342487cac09f42375d5029586b4fe3d70142a66a5e09c744cb86aa43e7bda0",
+    "bytes": 6456,
+    "source_sha256": "47c8d4b0bf38c886102f3ae86026e6281332688750fbef0fa0dc9a46f15b7f48"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Ministraux.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/mistral-3/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/mistral-3/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/news/mistral-3/ | https://mistral.ai/pricing/",
-    "sha256": "908a596ae83e228db807115cb50fab16c7e704e03daa5228f5f58090f2a0fcfb",
-    "bytes": 5486
+    "sha256": "7bff683bc350bd0bfa671153b51b35af4a04bd29edc27d60a8659f60242ef555",
+    "bytes": 5515,
+    "source_sha256": "908a596ae83e228db807115cb50fab16c7e704e03daa5228f5f58090f2a0fcfb"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Moderation.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Moderation.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/pricing/",
-    "sha256": "f89b6a0531b9265ffa977a4a3578123fecd581bce4af1e7d7365dc64a235d832",
-    "bytes": 1789
+    "sha256": "62a117055b4fc06591aba26b599ad9c02a76156057821f6aea203c439bdd2969",
+    "bytes": 1818,
+    "source_sha256": "f89b6a0531b9265ffa977a4a3578123fecd581bce4af1e7d7365dc64a235d832"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-OCR.svg",
     "source_url": "Mistral brand page display asset: model-icons/ocr.svg",
     "source_pages": "https://mistral.ai/brand/",
-    "sha256": "f10324dafcf0ab943d1eb0fcbfc9fc6a651a78662db1c4595d53292d2b1d9b05",
-    "bytes": 1751
+    "sha256": "4934d58a60a8cc8df6da96a2b9821525418bfb78797cc9bc53664ce4600ebdd4",
+    "bytes": 1780,
+    "source_sha256": "f10324dafcf0ab943d1eb0fcbfc9fc6a651a78662db1c4595d53292d2b1d9b05"
   },
   {
     "category": "pixel-sprites",
@@ -372,24 +411,27 @@
     "filename": "source/Icon-Model-Small.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/mistral-small-4/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/mistral-small-4/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/news/mistral-small-4/ | https://mistral.ai/pricing/",
-    "sha256": "78b9493bad8d43470522c0e69b7d0ddbf7763f4f78fd5636f2da78e8e0ae1cf1",
-    "bytes": 3990
+    "sha256": "fd32190d0253363f6887d6a3c499a3449aa3483021161876f47c15fd3f9a6d68",
+    "bytes": 4019,
+    "source_sha256": "78b9493bad8d43470522c0e69b7d0ddbf7763f4f78fd5636f2da78e8e0ae1cf1"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/Icon-Model-Voxtral.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-Voxtral.svg",
     "source_pages": "https://mistral.ai/brand/ | https://mistral.ai/fr/brand/ | https://mistral.ai/fr/models/ | https://mistral.ai/fr/news/voxtral-transcribe-2/ | https://mistral.ai/fr/news/voxtral-tts/ | https://mistral.ai/fr/pricing/ | https://mistral.ai/it/brand/ | https://mistral.ai/it/models/ | https://mistral.ai/it/news/voxtral-transcribe-2/ | https://mistral.ai/it/news/voxtral-tts/ | https://mistral.ai/it/pricing/ | https://mistral.ai/models/ | https://mistral.ai/news/voxtral-transcribe-2/ | https://mistral.ai/news/voxtral-tts/ | https://mistral.ai/pricing/",
-    "sha256": "5b219f3259667201aa62ee10ab8ccb82d05c89ad2390e166f9985410a100808f",
-    "bytes": 8345
+    "sha256": "5d6c787f93372767244f78fc2b283a14a497a529c258c7c113ef97832d54c475",
+    "bytes": 8374,
+    "source_sha256": "5b219f3259667201aa62ee10ab8ccb82d05c89ad2390e166f9985410a100808f"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-office-chair.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-office-chair.svg",
     "source_pages": "https://mistral.ai/fr/products/vibe/ | https://mistral.ai/it/products/vibe/ | https://mistral.ai/products/vibe/",
-    "sha256": "3d8ebd9f1a2dad15f57f353ffa2b0ce97df693d52a3d426b621ca22b0844ba29",
-    "bytes": 3583
+    "sha256": "f84360d3d8971b3d5c5144188e9a482eef28f77f671749995070c0ad2cfc99d6",
+    "bytes": 3612,
+    "source_sha256": "3d8ebd9f1a2dad15f57f353ffa2b0ce97df693d52a3d426b621ca22b0844ba29"
   },
   {
     "category": "pixel-sprites",
@@ -404,16 +446,18 @@
     "filename": "source/icon-pink-present.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-pink-present.svg",
     "source_pages": "https://mistral.ai/fr/pricing/ | https://mistral.ai/it/pricing/ | https://mistral.ai/pricing/",
-    "sha256": "02a61a8bdca12f806493ce02014397dc8c5d83d4ff68cf4cc1cb0e21c1cb7434",
-    "bytes": 15708
+    "sha256": "0ac97c7a5ecacb5674bcc68074f485d55af0b19aba0fed9ff0b3a01585ef38e2",
+    "bytes": 15737,
+    "source_sha256": "02a61a8bdca12f806493ce02014397dc8c5d83d4ff68cf4cc1cb0e21c1cb7434"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-puzzle-piece.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-puzzle-piece.svg",
     "source_pages": "https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/products/vibe/code/",
-    "sha256": "2d698462786eb63c335b8a7f3469df59b9a24bb0a4b6ae87dfd35cdff1105141",
-    "bytes": 12086
+    "sha256": "6b5140cf052254d9619122ba9762da11c749504e53b75c93eaaafd18776f0125",
+    "bytes": 12115,
+    "source_sha256": "2d698462786eb63c335b8a7f3469df59b9a24bb0a4b6ae87dfd35cdff1105141"
   },
   {
     "category": "pixel-sprites",
@@ -428,8 +472,9 @@
     "filename": "source/icon-rocks.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-rocks.svg",
     "source_pages": "https://mistral.ai/fr/products/compute/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/products/compute/",
-    "sha256": "54761a24dbee63e89315c547defd793e9c7436e41962aa006cf039123f3b42b0",
-    "bytes": 5296
+    "sha256": "0e04a20d2007ca94e2922099fe45682e5f3baa7b83ef4741474a7cd65fc6246a",
+    "bytes": 5325,
+    "source_sha256": "54761a24dbee63e89315c547defd793e9c7436e41962aa006cf039123f3b42b0"
   },
   {
     "category": "pixel-sprites",
@@ -444,24 +489,27 @@
     "filename": "source/icon-ruby.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-ruby.svg",
     "source_pages": "https://mistral.ai/fr/pricing/ | https://mistral.ai/it/pricing/ | https://mistral.ai/pricing/",
-    "sha256": "3b87539269d576e0be8f27d8626dcf00bcce31444f09596f68dba270d01c9011",
-    "bytes": 11729
+    "sha256": "c98c9697309ee56dee258aaaae4811291b7446fc8bb3d539f7e2579349991b13",
+    "bytes": 11758,
+    "source_sha256": "3b87539269d576e0be8f27d8626dcf00bcce31444f09596f68dba270d01c9011"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-shield-check.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-shield-check.svg",
     "source_pages": "https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/solutions/document-ai/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/solutions/document-ai/ | https://mistral.ai/products/compute/ | https://mistral.ai/solutions/document-ai/",
-    "sha256": "3f06d6c1673a0e70544fabbcef7ebf78354c7a1188483f5df188797407c044d1",
-    "bytes": 13066
+    "sha256": "485488c9dc20dbfaf990813ce5adf35fa5ae96318b3ccfdc2d123d3c1f3b7113",
+    "bytes": 13095,
+    "source_sha256": "3f06d6c1673a0e70544fabbcef7ebf78354c7a1188483f5df188797407c044d1"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-target.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-target.svg",
     "source_pages": "https://mistral.ai/contact/ | https://mistral.ai/fr/contact/ | https://mistral.ai/it/contact/",
-    "sha256": "b414a4c81e0430ee41a14f2920c8261af5f116f09240a2f74f64df0c99da3f53",
-    "bytes": 8353
+    "sha256": "9106b717c847403bfcbe8727e1ff841fe091a7c07202e6cb50b76b4cd632c7f6",
+    "bytes": 8382,
+    "source_sha256": "b414a4c81e0430ee41a14f2920c8261af5f116f09240a2f74f64df0c99da3f53"
   },
   {
     "category": "pixel-sprites",
@@ -476,39 +524,106 @@
     "filename": "source/icon-tool.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-tool.svg",
     "source_pages": "https://mistral.ai/fr/industry/manufacturing/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/solutions/ | https://mistral.ai/fr/solutions/coding/ | https://mistral.ai/fr/solutions/custom-model-training/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/industry/manufacturing/ | https://mistral.ai/it/industry/manufacturing/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/solutions/ | https://mistral.ai/it/solutions/coding/ | https://mistral.ai/it/solutions/custom-model-training/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/products/compute/ | https://mistral.ai/solutions/ | https://mistral.ai/solutions/coding/ | https://mistral.ai/solutions/custom-model-training/ | https://mistral.ai/solutions/speech/",
-    "sha256": "d7bd60aadb6fbfd707ccad5c51c2b63b08d5d3c43edc81f9406bcbf90c29f8e3",
-    "bytes": 2350
+    "sha256": "20070787f0b69aa84e67dda28eef6b9eae9b70c4ce4964311cd2ad499592ac6b",
+    "bytes": 2379,
+    "source_sha256": "d7bd60aadb6fbfd707ccad5c51c2b63b08d5d3c43edc81f9406bcbf90c29f8e3"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-translation.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-translation.svg",
     "source_pages": "https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/solutions/speech/",
-    "sha256": "a84c2be9d2c4aadff8a520c651e7459067beee30ec84b477adaeee4f7d3d01d1",
-    "bytes": 3543
+    "sha256": "44c4adffe425cde0ba1cc4b73596705326e5e872396199db40d5ed23323920f8",
+    "bytes": 3572,
+    "source_sha256": "a84c2be9d2c4aadff8a520c651e7459067beee30ec84b477adaeee4f7d3d01d1"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/icon-truck.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/icon-truck.svg",
     "source_pages": "https://mistral.ai/fr/services/ | https://mistral.ai/fr/solutions/speech/ | https://mistral.ai/it/services/ | https://mistral.ai/it/solutions/speech/ | https://mistral.ai/services/ | https://mistral.ai/solutions/speech/",
-    "sha256": "5179966cf574578a271009a2ba0ba3dfeb515e7a285feb5f043d5e3c4a138904",
-    "bytes": 2800
+    "sha256": "3d788582522a434e123b1cbb1e06e80adcf591319ff48c598871f1f389cdab25",
+    "bytes": 2829,
+    "source_sha256": "5179966cf574578a271009a2ba0ba3dfeb515e7a285feb5f043d5e3c4a138904"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/robot.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/robot.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/fr/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/industry/public-sector/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/fr/products/vibe/code/ | https://mistral.ai/industry/finance/ | https://mistral.ai/industry/public-sector/ | https://mistral.ai/it/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/industry/public-sector/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/it/products/vibe/code/ | https://mistral.ai/preview/ | https://mistral.ai/products/compute/ | https://mistral.ai/products/vibe/code/",
-    "sha256": "9c974180cd9984d384c2e41af60d50fb988703439cebb0da5dd7dc952992bb58",
-    "bytes": 2168
+    "sha256": "3b4e2fb17289826fb26347a6472cb13875dfa0bb984715beb018667a7451aea1",
+    "bytes": 2197,
+    "source_sha256": "9c974180cd9984d384c2e41af60d50fb988703439cebb0da5dd7dc952992bb58"
   },
   {
     "category": "pixel-sprites",
     "filename": "source/satelite.svg",
     "source_url": "https://mistral.ai/cms-media/api/media/file/satelite.svg",
     "source_pages": "https://mistral.ai/ | https://mistral.ai/fr/ | https://mistral.ai/fr/industry/finance/ | https://mistral.ai/fr/products/compute/ | https://mistral.ai/industry/finance/ | https://mistral.ai/it/ | https://mistral.ai/it/industry/finance/ | https://mistral.ai/it/products/compute/ | https://mistral.ai/preview/ | https://mistral.ai/products/compute/",
-    "sha256": "e1f9823587cc9202fdedf3e5188a1919dc268059c08b811efb1646cc05654550",
-    "bytes": 3860
+    "sha256": "446a2905a7a7a489356670220ee626c971def108edc6159a28904727a065c1a3",
+    "bytes": 3889,
+    "source_sha256": "e1f9823587cc9202fdedf3e5188a1919dc268059c08b811efb1646cc05654550"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Mistral-5-Nano.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "5f70eb7ace865e808eecc758b24d40fda1d12925a3fe4e825f8217da083e90c3",
+    "bytes": 2844,
+    "source_sha256": "47736b392fbf21c60c3e37d19719de47c967ead4bae4cbb9c0628fac013fbdee"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Mistral-5-Flash.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "f1ecce5f9bda4254cfb9e1c3ad60ae4ad6bd470bb9fa990ee178641fcca2f755",
+    "bytes": 5336,
+    "source_sha256": "d789b921bc287ce291ea1772e237bc16c1b0a7fa5cb62a8200f899e4c1435117"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Crashstral.webp",
+    "source_url": "https://mistral.ai/_astro/Icon-Model-Crashtral_Z1bVitq.webp",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "f6de919f8f80a6454b1be15542f56b8add562a1bbbb2ebd664ee823d575b0f2b",
+    "bytes": 2342
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Large-4.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "a6a6cd479fbb06dbe525b58da2132c66e3857bfa41433eb1f19662934b597100",
+    "bytes": 11917,
+    "source_sha256": "a3895b64f7843c8d51520eab65294be848e2c83f5c92a9d856dc5841d7e4f012"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Timestral.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/timestral-icon-model.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "ec92c64b11c0307339e29cd56b1b20e4872515b9af0a52919d85cbe5713207e9",
+    "bytes": 5273,
+    "source_sha256": "dc0970a35b92f86c51f621e33e1ae2313b17cdcb0b84eeabc76c06f32d9c0810"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Clipstral.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/Icon-L-Model%3DClipstral.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "7577da1b1aafc20230621957d0663efa98d0c7f86f8a5888c61d0f385a0ce997",
+    "bytes": 3277,
+    "source_sha256": "9fbd0c239ad4dccca45c3172bfc27ba583a5164c778774c0f4fa24589ea23c09"
+  },
+  {
+    "category": "model-sprites",
+    "filename": "source/Icon-Model-Voxtral-TTS.svg",
+    "source_url": "https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg",
+    "source_pages": "https://mistral.ai/brand/",
+    "sha256": "79dd498d3682ef26f02475cde736920e40df7fa45f1c34827b2b6296a5a85c5d",
+    "bytes": 8976,
+    "source_sha256": "83b187d5259eacda647d12e4b47967c8a715bd3cfce2b2781ef075631eaa5830"
   }
 ]
