@@ -2,6 +2,8 @@
 
 > An unofficial, searchable collection of transparent **Mistral AI pixel-art sprites**, model emblems, and animated pixel cats. Website screenshots, page thumbnails, opaque backgrounds, and duplicate assets are excluded.
 
+![Animated Mistral pixel cat](source/cats/cat-chilling-black.gif)
+
 ## Gallery
 
 All 81 sprites are shown below. The 22 additions from December 2026 appear first.
