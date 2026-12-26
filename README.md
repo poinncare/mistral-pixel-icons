@@ -2,7 +2,11 @@
 
 > An unofficial, searchable collection of transparent **Mistral AI pixel-art sprites**, model emblems, and animated pixel cats. Website screenshots, page thumbnails, opaque backgrounds, and duplicate assets are excluded.
 
-![Overview of all Mistral pixel sprites, with still frames for the animated cats](showcase/icon-grid.png)
+## Gallery
+
+All 81 sprites are shown below. The 22 additions from December 2026 appear first.
+
+![Gallery of all 81 Mistral pixel sprites, with still frames for the animated cats](showcase/icon-grid.png?v=094a94f60e84)
 
 ## Library layout
 
